@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">Lab03 Challange</string>
+    <string name="hint_text">Scrie altceva</string>
+    <string name="buton_schimba">Buton schimbă textul</string>
+    <string name="text_view">Text View</string>
+    <string name="confirm">Confirm</string>
+    <string name="eroare_gol">Scrie un text mai întâi</string>
+    <string name="text_schimbat">Textul a fost schimbat</string>
+</resources>

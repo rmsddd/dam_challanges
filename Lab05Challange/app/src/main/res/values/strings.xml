@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">Lab05 Challange</string>
+    <string name="digital">Digital</string>
+    <string name="este_smart">Este Smart?</string>
+    <string name="analogic">Analogic</string>
+    <string name="hint_marca">Marca</string>
+    <string name="hint_pret">Pret</string>
+    <string name="salveaza">Salveaza\n\n</string>
+    <string name="adauga">Adauga\n</string>
+
+</resources>

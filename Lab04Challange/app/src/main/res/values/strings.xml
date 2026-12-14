@@ -1,0 +1,40 @@
+<resources>
+    <string name="app_name">Lab04 Challange</string>
+
+    <!-- MainActivity -->
+    <string name="adauga_obiect">Adaugă obiect</string>
+    <string name="niciun_ceas">Niciun ceas adăugat</string>
+    <string name="afisare_marca">Marca: %1$s</string>
+    <string name="afisare_pret">Preț: %1$d lei</string>
+    <string name="afisare_tip">Tip: %1$s</string>
+    <string name="afisare_material">Material curea: %1$s</string>
+    <string name="afisare_smart">Este smart: %1$s</string>
+    <string name="afisare_optiuni">Opțiuni extra: %1$s</string>
+    <string name="afisare_rating">Rating: %1$.1f / 5</string>
+    <string name="da">Da</string>
+    <string name="nu">Nu</string>
+    <string name="fara_optiuni">niciuna</string>
+
+    <!-- AddActivity -->
+    <string name="hint_marca">Marca</string>
+    <string name="hint_pret">Preț (lei)</string>
+    <string name="eticheta_tip">Tip</string>
+    <string name="analogic">Analogic</string>
+    <string name="digital">Digital</string>
+    <string name="eticheta_material">Material curea</string>
+    <string name="este_smart">Este smart?</string>
+    <string name="eticheta_optiuni">Opțiuni extra</string>
+    <string name="rezistent_apa">Rezistent la apă</string>
+    <string name="cronometru">Cronometru</string>
+    <string name="cutie_cadou">Cutie cadou</string>
+    <string name="eticheta_rating">Rating</string>
+    <string name="salveaza">Salvează</string>
+    <string name="camp_obligatoriu">Câmp obligatoriu</string>
+
+    <string-array name="materiale">
+        <item>Piele</item>
+        <item>Metal</item>
+        <item>Silicon</item>
+        <item>Textil</item>
+    </string-array>
+</resources>

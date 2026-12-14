@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">Lab06Challange</string>
+    <string name="scrie_text">Scrie text</string>
+    <string name="afiseaza_text">Afiseaza text</string>
+    <string name="navigation_drawer_open">Deschide meniul</string>
+    <string name="navigation_drawer_close">Închide meniul</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+</resources>

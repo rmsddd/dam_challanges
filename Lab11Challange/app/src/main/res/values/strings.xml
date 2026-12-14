@@ -1,0 +1,43 @@
+<resources>
+    <string name="app_name">Lab11 Challange</string>
+
+    <!-- MainActivity -->
+    <string name="adauga">Adaugă ceas</string>
+    <string name="setari">Setări</string>
+    <string name="stergere">Ștergere</string>
+    <string name="confirmare_stergere">Sigur vrei să ștergi ceasul?</string>
+    <string name="da">Da</string>
+    <string name="nu">Nu</string>
+    <string name="salvat">Salvat în fișier</string>
+    <string name="eroare_citire">Fișierul nu a putut fi citit</string>
+    <string name="eroare_salvare">Fișierul nu a putut fi salvat</string>
+
+    <!-- AddActivity -->
+    <string name="hint_marca">Marca</string>
+    <string name="hint_pret">Preț (lei)</string>
+    <string name="analogic">Analogic</string>
+    <string name="digital">Digital</string>
+    <string name="este_smart">Este smart?</string>
+    <string name="data_cumpararii">Data cumpărării</string>
+    <string name="salveaza">Salvează</string>
+    <string name="camp_obligatoriu">Câmp obligatoriu</string>
+
+    <!-- SetariActivity -->
+    <string name="dimensiune_text">Dimensiune text: %1$d sp</string>
+    <string name="culoare_text">Culoare text</string>
+    <string name="exemplu_text">Așa vor arăta textele</string>
+
+    <!-- Numele si culorile sunt in aceeasi ordine -->
+    <string-array name="nume_culori">
+        <item>Negru</item>
+        <item>Roșu</item>
+        <item>Verde</item>
+        <item>Albastru</item>
+    </string-array>
+    <integer-array name="valori_culori">
+        <item>@color/black</item>
+        <item>@color/rosu</item>
+        <item>@color/verde</item>
+        <item>@color/albastru</item>
+    </integer-array>
+</resources>

@@ -1,0 +1,121 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".AddActivity">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <EditText
+            android:id="@+id/etMarca"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="@string/hint_marca"
+            android:inputType="text" />
+
+        <!-- maxLength 9: numarul incape sigur intr-un int -->
+        <EditText
+            android:id="@+id/etPret"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="@string/hint_pret"
+            android:inputType="number"
+            android:maxLength="9" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:text="@string/eticheta_tip" />
+
+        <RadioGroup
+            android:id="@+id/rgTip"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:checkedButton="@+id/rbAnalogic"
+            android:orientation="horizontal">
+
+            <RadioButton
+                android:id="@+id/rbAnalogic"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/analogic" />
+
+            <RadioButton
+                android:id="@+id/rbDigital"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/digital" />
+        </RadioGroup>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:text="@string/eticheta_material" />
+
+        <Spinner
+            android:id="@+id/spMaterial"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:entries="@array/materiale" />
+
+        <Switch
+            android:id="@+id/swSmart"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:layout_marginTop="8dp"
+            android:text="@string/este_smart" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="@string/eticheta_optiuni" />
+
+        <CheckBox
+            android:id="@+id/cbApa"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/rezistent_apa" />
+
+        <CheckBox
+            android:id="@+id/cbCronometru"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/cronometru" />
+
+        <CheckBox
+            android:id="@+id/cbCutie"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/cutie_cadou" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="@string/eticheta_rating" />
+
+        <RatingBar
+            android:id="@+id/rbRating"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:numStars="5"
+            android:stepSize="0.5" />
+
+        <Button
+            android:id="@+id/btnSalveaza"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:text="@string/salveaza" />
+    </LinearLayout>
+
+</ScrollView>

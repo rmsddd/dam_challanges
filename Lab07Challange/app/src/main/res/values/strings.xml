@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">Lab07 Challange</string>
+    <string name="text_initial">Apasă butonul pentru a încărca datele</string>
+    <string name="incarca_datele">Încarcă Datele</string>
+    <string name="se_incarca">Se încarcă…</string>
+    <string name="imagine_descarcata">Imagine descărcată</string>
+    <string name="eroare_text">Textul nu a putut fi descărcat</string>
+    <string name="eroare_imagine">Imaginea nu a putut fi descărcată</string>
+</resources>

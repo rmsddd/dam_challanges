@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Lab09 Challange</string>
+    <string name="incarca_ceasurile">Încarcă ceasurile</string>
+    <string name="elemente_incarcate">Elemente încărcate: %1$d</string>
+    <string name="eroare_descarcare">Datele nu au putut fi descărcate</string>
+    <string name="eroare_json">Datele primite nu sunt un JSON valid</string>
+</resources>

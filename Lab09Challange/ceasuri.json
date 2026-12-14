@@ -1,0 +1,30 @@
+[
+  {
+    "marca": "Casio",
+    "pret": 250,
+    "esteSmart": false,
+    "tip": "Digital",
+    "dataCumpararii": "12/3/2024"
+  },
+  {
+    "marca": "Samsung",
+    "pret": 1200,
+    "esteSmart": true,
+    "tip": "Digital",
+    "dataCumpararii": "5/10/2025"
+  },
+  {
+    "marca": "Seiko",
+    "pret": 1800,
+    "esteSmart": false,
+    "tip": "Analogic",
+    "dataCumpararii": "20/7/2023"
+  },
+  {
+    "marca": "Fossil",
+    "pret": 700,
+    "esteSmart": false,
+    "tip": "Analogic",
+    "dataCumpararii": "1/12/2025"
+  }
+]

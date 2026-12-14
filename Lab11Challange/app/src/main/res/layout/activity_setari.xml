@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    tools:context=".SetariActivity">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <TextView
+            android:id="@+id/tvDimensiune"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content" />
+
+        <SeekBar
+            android:id="@+id/sbDimensiune"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:max="30"
+            android:min="12" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:text="@string/culoare_text" />
+
+        <Spinner
+            android:id="@+id/spCuloare"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:entries="@array/nume_culori" />
+
+        <TextView
+            android:id="@+id/tvExemplu"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:layout_marginBottom="24dp"
+            android:text="@string/exemplu_text" />
+
+        <Button
+            android:id="@+id/btnSalveazaSetari"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/salveaza" />
+    </LinearLayout>
+
+</LinearLayout>

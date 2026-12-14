@@ -1,0 +1,31 @@
+<resources>
+    <string name="app_name">Lab12 Challange</string>
+
+    <!-- MainActivity -->
+    <string name="hint_text">Marcă / literă</string>
+    <string name="hint_minim">Preț minim / prag</string>
+    <string name="hint_maxim">Preț maxim</string>
+    <string name="btn_insereaza">1. Inserează</string>
+    <string name="btn_toate">2. Toate</string>
+    <string name="btn_marca">3. După marcă</string>
+    <string name="btn_interval">4. Interval preț</string>
+    <string name="btn_sterge">5. Șterge la prag</string>
+    <string name="btn_incrementeaza">6. Preț +1</string>
+    <string name="titlu_stergere">Ce ceasuri ștergi?</string>
+    <string name="mai_mari">Preț &gt; %1$d</string>
+    <string name="mai_mici">Preț &lt; %1$d</string>
+    <string name="renunta">Renunță</string>
+    <string name="sterse">Ceasuri șterse: %1$d</string>
+    <string name="modificate">Ceasuri modificate: %1$d</string>
+    <string name="gasite">Ceasuri găsite: %1$d</string>
+
+    <!-- AddActivity -->
+    <string name="hint_marca">Marca</string>
+    <string name="hint_pret">Preț (lei)</string>
+    <string name="analogic">Analogic</string>
+    <string name="digital">Digital</string>
+    <string name="este_smart">Este smart?</string>
+    <string name="data_cumpararii">Data cumpărării</string>
+    <string name="salveaza">Salvează</string>
+    <string name="camp_obligatoriu">Câmp obligatoriu</string>
+</resources>
